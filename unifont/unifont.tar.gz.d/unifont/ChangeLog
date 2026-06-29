@@ -1,3 +1,46 @@
+2026-06-28  Paul Hardy <unifoundry@gmail.com>
+	* Version 17.0.05.
+	* plane00-nonprinting.hex:
+	  - Lucas2763 fixed the "N" in the glyph for U+FEFF.
+	* font/plane00/unifont-base.hex:
+	  - Adjusted U+0E1A and U+0E1B to prevent their looking like
+	    other letters in the same script.  Thanks to Rachpol
+	    Kraithong for reporting this.
+	  - Yzy32767 has improved the Bopomofo Extension glyphs
+	    (U+31A0..U+31BF) to match the style of the previous
+	    change to Bopomofo basic block.
+	  - Lucas2763 redrew Syriac Supplement glyphs U+0860..U+0865
+	    and U+0867..U+086A.
+	  - David Corbett redrew Syriac Supplement glyph U+0866.
+	  - Kusanagi_Sans adjusted U+9FA9 to make the right column empty.
+	* font/plane00/wqy.hex:
+	  - 幻鹫_Blezig redrew U+3D07 to add a missing pixel and to
+	    avoid a collision with the third 水 (water) component.
+	  - Kusanagi_Sans adjusted U+56B9, U+74D2, U+9FA7, and U+9FAA
+	    so the rightmost column would be empty, conforming to the
+	    rest of the Chinese glyphs.
+	* font/plane01/plane01.hex:
+	  - Hayden Wong has drawn Tangut Components glyphs U+18800..U+188FF.
+	* font/plane02/zh-plane02.hex:
+	  - Paul Hardy added a missing pixel in U+2072A and removed U+24295,
+	    which was the glyph for U+24259.  Thanks to Lucas2763 for noticing
+	    these errors.
+	  - 幻鹫_Blezig added the following 596 glyphs:
+	    U+23D13, U+2633D, U+26C29, and U+2795B..U+27BAA.
+	  - 幻鹫_Blezig also added the 172 missing glyphs in the range
+	    U+27900–U+27BFF:
+	    U+27900..U+2790E, U+27910..U+27916, U+27918..U+27943,
+	    U+27945..U+2795A, U+27BAB..U+27BC5, and U+27BC7..U+27BFF.
+	  - Lucas2763 has added these 53 glyphs: U+20800..U+20802,
+	    U+20804..U+20806, U+20808, and U+20809..U+20837.
+	  - Kusanagi_Sans modified U+2012F, U+20176, U+201EB, U+2020A,
+	    U+20223, U+20228, U+202ED, U+24AC9, U+25562, U+2648D, and
+	    U+29BDD to make the right column empty.
+	  - Lakejason0 (湖 远星) adjusted U+201A2 to make the right
+	    column empty.
+	* font/plane03/zh-plane03.hex:
+	  - Kusanagi_Sans modified U+323F7 to make the right column empty.
+
 2026-03-13  Paul Hardy <unifoundry@gmail.com>
 	* Version 17.0.04.
 	* Makefile:

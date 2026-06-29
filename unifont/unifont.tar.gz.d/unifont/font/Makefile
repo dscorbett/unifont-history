@@ -21,7 +21,7 @@ FONTFORGE = fontforge
 PERL = 
 
 PACKAGE = "unifont"
-VERSION = 17.0.04
+VERSION = 17.0.05
 
 COPYRIGHT = "Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, \
 Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, \
@@ -71,8 +71,8 @@ PNGDIR = $(COMPILED_DIR)/png
 # make file to complete correctly.  If you don't want either format,
 # use the BMP format because it builds faster thant he PNG format.
 #
-#GRAPHICS=png
-GRAPHICS=bmp
+GRAPHICS=png
+#GRAPHICS=bmp
 
 GRAPHICS_DIR = $(COMPILED_DIR)/$(GRAPHICS)
 

@@ -1,3 +1,10 @@
+2026-06-28: Release 17.0.05
+  * Improved Plane 0 Bopomofo Extension glyphs to match
+    the style of the main Bopomofo block.
+  * Several other minor Plane 0 glyph adjustments.
+  * 256 Tangut Components glyphs added to Plane 1.
+  * Over 800 new Plane 2 Chinese glyphs.
+
 2026-03-13: Release 17.0.04
   * Kusanagi_Sans and Kao Chen-tung (高振東) added a set of over
     28,000 Unicode Standard T-source Chinese glyphs, adding a new
