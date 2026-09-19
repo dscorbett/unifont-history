@@ -4,7 +4,7 @@ SHELL = "/bin/sh"
 CC     ?= gcc
 CFLAGS ?= -g -O2
 
-VERSION = 17.0.05
+VERSION = 18.0.01
 
 BINDIR=../../../bin
 

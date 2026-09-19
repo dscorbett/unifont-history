@@ -1,3 +1,61 @@
+2026-09-16  Paul Hardy <unifoundry@gmail.com>
+	* Version 18.0.01.
+	* Added new Plane 0 glyphs.
+	* font/Makefile:
+	  - Added bdf-stamp as a dependency for targets ttf-stamp,
+	    ttf-csur-stamp, and ttf-upper-stamp.  [Savannah bug #68505]
+	  - Removed the file plane00/izmg16-plane00.hex from the definition
+	    for ALL_HEX_PLANE00.  Now the default CJKV glyphs in source file
+	    font/plane00/wqy.hex are preserved in unifont_all-$(VERSION).hex.
+	* font/plane00/izmg16-plane00.hex:
+	  - Paul Hardy:
+	    o Modified U+90F7 and U+97FF.  [Savannah bug #68626]
+	    o Modified U+9060.  [Savannah bug #68628]
+	    o Modified U+79F0.  [Savannah bug #68631]
+	    o Modified U+559E.  [Savannah bug #68632]
+	* font/plane00/t-source.hex: 高 振東 (Levi) updated U+35E9, U+3862,
+	  U+43DE, and U+4BCE per Unicode 18.0.0 changes.
+	* font/plane00/unifont-base.hex:
+	  - Paul Hardy:
+	    o Added new Unicode 18.0.0 glyphs in Armenian, Hebrew,
+	      Oriya, Combining Diacritical Marks Extended, Subscripts
+	      and Superscripts, Currency Symbols (except the Omani Riyal
+	      symbol), Supplemental Punctuation, Latin Extended-D, and
+	      Latin-Extended-E.
+	    o Updated U+238C and U+A71F per the Unicode 18.0.0 changes.
+	  - David Corbett:
+	    o Updated Arabic glyph U+06C4 per the Unicode 18.0.0 change.
+	    o Modified Latin glyphs U+0271, U+027F, U+0285, U+02A9, U+02AE,
+	      U+1D4F, U+1D83, U+1DB0, U+1DB2, U+1DB7, and U+1DB8 to better
+	      match updates in the Latin Extended-G range.
+	    o Drew the Omani Riyal currency symbol (U+20C4).
+	    o Further modified glyphs U+02C8, U+05C8, U+208F, U+20C2, U+20C3,
+	      U+AB4B, U+AB4C, U+AB6C, and U+AB6D.
+	* font/plane01/plane01.hex:
+	  - Paul Hardy:
+	    o Drew the new glyphs in Latin Extended-F, Devanagari
+	      Extended-A, Bengali Supplement, Musical Symbols, Musical
+	      Symbols Supplement, Mathematical Alphanumeric Symbols, Enclosed
+	      Alphanumeric Supplement, Transport and Map Symbols, Geometric
+	      Shapes Extended, and Symbols and Pictographs Extended-A.
+	    o Updated Alchemical Symbols U+1F730, U+1F73C, and U+1F76D
+	      per the Unicode 18.0.0 change.
+	  - evie undis updated Latin Extended-G glyphs (U+1DF00..U+1DFFF).
+	  - David Corbett:
+	    o Added the new glyphs in Arabic Extended-C (U+10EC0..U+10EFF).
+	    o Further updated Latin Extended-G glyphs (U+1DF00..U+1DFFF).
+	    o Updated Miscellaneous Symbols Supplement (U+1CEC0..U+1CEFF).
+	    o Added glyphs in new Unicode 18.0.0 range Miscellaneous Symbols
+	      and Arrows Extended (U+1DB00..U+1DBFF).
+	    o Further modified U+1D13A, U+1D13B, U+1D13C, U+1D1F7, and U+1D1FF.
+	  - Johnnie Weaver added new glyphs in:
+	    o Khitan Small Script (U+18B00..U+18CFF)
+	    o Kana Extended-A (U+1B100..U+1B12F)
+	    o Small Kana Extension (U+1B130..U+1B16F).
+	* font/plane02/zh-plane02.hex:
+	  - Lakejason0 (湖 远星) has drawn the new CJK Unified Ideographs
+	    Extension D ideograph, U+2B81E.
+
 2026-06-28  Paul Hardy <unifoundry@gmail.com>
 	* Version 17.0.05.
 	* plane00-nonprinting.hex:

@@ -346,7 +346,8 @@ FFFE-FFFF Noncharacters
 011D00-011D5F Masaram Gondi
 011D60-011DAF Gunjala Gondi
 011DB0-011DEF Tolong Siki
-011DF0-011EDF Unassigned
+011DF0-011DFF Bengali Supplement
+011E00-011EDF Unassigned
 011EE0-011EFF Makasar
 011F00-011F5F Kawi
 011F60-011FAF Unassigned
@@ -355,7 +356,8 @@ FFFE-FFFF Noncharacters
 012000-0123FF Cuneiform
 012400-01247F Cuneiform Numbers and Punctuation
 012480-01254F Early Dynastic Cuneiform
-012550-012F8F Unassigned
+012550-01268F Archaic Cuneiform Numerals
+012690-012F8F Unassigned
 012F90-012FFF Cypro-Minoan
 013000-01342F Egyptian Hieroglyphs
 013430-01345F Egyptian Hieroglyph Format Controls
@@ -382,10 +384,12 @@ FFFE-FFFF Noncharacters
 017000-0187FF Tangut
 018800-018AFF Tangut Components
 018B00-018CFF Khitan Small Script
-018D00-018D0F Tangut Supplement
-018D10-018D7F Unassigned
+018D00-018D20 Tangut Supplement
+018D21-018D7F Unassigned
 018D80-018DFF Tangut Components Supplement
-018E00-01AFEF Unassigned
+018E00-01919F Jurchen
+0191A0-0191DF Jurchen Radicals
+0191E0-01AFEF Unassigned
 01AFF0-01AFFF Kana Extended-B
 01B000-01B0FF Kana Supplement
 01B100-01B12F Kana Extended-A
@@ -402,7 +406,8 @@ FFFE-FFFF Noncharacters
 01D000-01D0FF Byzantine Musical Symbols
 01D100-01D1FF Musical Symbols
 01D200-01D24F Ancient Greek Musical Notation
-01D250-01D2BF Unassigned
+01D250-01D28F Musical Symbols Supplement
+01D290-01D2BF Unassigned
 01D2C0-01D2DF Kaktovik Numerals
 01D2E0-01D2FF Mayan Numerals
 01D300-01D35F Tai Xuan Jing Symbols
@@ -410,7 +415,9 @@ FFFE-FFFF Noncharacters
 01D380-01D3FF Unassigned
 01D400-01D7FF Mathematical Alphanumeric Symbols
 01D800-01DAAF Sutton Sign Writing
-01DAB0-01DEFF Unassigned
+01DAB0-01DAFF Unassigned
+01DB00-01DBFF Miscellaneous Symbols and Arrows Extended
+01DC00-01DEFF Unassigned
 01DF00-01DFFF Latin Extended-G
 01E000-01E02F Glagolitic Supplement
 01E030-01E08F Cyrillic Extended-D

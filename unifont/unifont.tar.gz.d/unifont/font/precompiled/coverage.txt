@@ -346,7 +346,8 @@ Covered      Range        Script
  100.0% U+11D00..U+11D5F  Masaram Gondi
  100.0% U+11D60..U+11DAF  Gunjala Gondi
  100.0% U+11DB0..U+11DEF  Tolong Siki
- 100.0% U+11DF0..U+11EDF  Unassigned
+ 100.0% U+11DF0..U+11DFF  Bengali Supplement
+ 100.0% U+11E00..U+11EDF  Unassigned
  100.0% U+11EE0..U+11EFF  Makasar
  100.0% U+11F00..U+11F5F  Kawi
  100.0% U+11F60..U+11FAF  Unassigned
@@ -355,7 +356,8 @@ Covered      Range        Script
   10.0% U+12000..U+123FF  Cuneiform
    9.4% U+12400..U+1247F  Cuneiform Numbers and Punctuation
    5.8% U+12480..U+1254F  Early Dynastic Cuneiform
- 100.0% U+12550..U+12F8F  Unassigned
+   2.8% U+12550..U+1268F  Archaic Cuneiform Numerals
+ 100.0% U+12690..U+12F8F  Unassigned
  100.0% U+12F90..U+12FFF  Cypro-Minoan
    0.1% U+13000..U+1342F  Egyptian Hieroglyphs
  100.0% U+13430..U+1345F  Egyptian Hieroglyph Format Controls
@@ -382,10 +384,12 @@ Covered      Range        Script
    0.0% U+17000..U+187FF  Tangut
   33.3% U+18800..U+18AFF  Tangut Components
  100.0% U+18B00..U+18CFF  Khitan Small Script
-   0.0% U+18D00..U+18D0F  Tangut Supplement
-  86.6% U+18D10..U+18D7F  Unassigned
+   0.0% U+18D00..U+18D20  Tangut Supplement
+ 100.0% U+18D21..U+18D7F  Unassigned
   10.2% U+18D80..U+18DFF  Tangut Components Supplement
- 100.0% U+18E00..U+1AFEF  Unassigned
+   1.5% U+18E00..U+1919F  Jurchen
+  20.3% U+191A0..U+191DF  Jurchen Radicals
+ 100.0% U+191E0..U+1AFEF  Unassigned
  100.0% U+1AFF0..U+1AFFF  Kana Extended-B
  100.0% U+1B000..U+1B0FF  Kana Supplement
  100.0% U+1B100..U+1B12F  Kana Extended-A
@@ -402,7 +406,8 @@ Covered      Range        Script
  100.0% U+1D000..U+1D0FF  Byzantine Musical Symbols
  100.0% U+1D100..U+1D1FF  Musical Symbols
  100.0% U+1D200..U+1D24F  Ancient Greek Musical Notation
- 100.0% U+1D250..U+1D2BF  Unassigned
+ 100.0% U+1D250..U+1D28F  Musical Symbols Supplement
+ 100.0% U+1D290..U+1D2BF  Unassigned
  100.0% U+1D2C0..U+1D2DF  Kaktovik Numerals
  100.0% U+1D2E0..U+1D2FF  Mayan Numerals
  100.0% U+1D300..U+1D35F  Tai Xuan Jing Symbols
@@ -410,8 +415,10 @@ Covered      Range        Script
  100.0% U+1D380..U+1D3FF  Unassigned
  100.0% U+1D400..U+1D7FF  Mathematical Alphanumeric Symbols
  100.0% U+1D800..U+1DAAF  Sutton Sign Writing
- 100.0% U+1DAB0..U+1DEFF  Unassigned
- 100.0% U+1DF00..U+1DFFF  Latin Extended-G
+ 100.0% U+1DAB0..U+1DAFF  Unassigned
+ 100.0% U+1DB00..U+1DBFF  Miscellaneous Symbols and Arrows Extended
+ 100.0% U+1DC00..U+1DEFF  Unassigned
+  80.1% U+1DF00..U+1DFFF  Latin Extended-G
  100.0% U+1E000..U+1E02F  Glagolitic Supplement
  100.0% U+1E030..U+1E08F  Cyrillic Extended-D
  100.0% U+1E090..U+1E0FF  Unassigned
@@ -460,7 +467,7 @@ Covered      Range        Script
    2.5% U+2A700..U+2B739  CJK Unified Ideographs Extension C
  100.0% U+2B73A..U+2B73F  Unassigned
  100.0% U+2B740..U+2B81D  CJK Unified Ideographs Extension D
-   0.0% U+2B81E..U+2B81F  Unassigned
+  50.0% U+2B81E..U+2B81F  Unassigned
    3.1% U+2B820..U+2CEA1  CJK Unified Ideographs Extension E
   85.7% U+2CEA2..U+2CEAF  Unassigned
    0.6% U+2CEB0..U+2EBE0  CJK Unified Ideographs Extension F

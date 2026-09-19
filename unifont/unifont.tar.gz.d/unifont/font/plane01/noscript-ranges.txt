@@ -109,7 +109,8 @@
 ; Masaram Gondi
 ; Gunjala Gondi
 ; Tolong Siki
-011DF0 011EDF
+; Bengali Supplement
+011E00 011EDF
 ; Makasar
 ; Kawi
 011F60 011FAF
@@ -118,7 +119,8 @@
 ; Cuneiform
 ; Cuneiform Numbers and Punctuation
 ; Early Dynastic Cuneiform
-012550 012F8F
+; Archaic Cuneiform Numerals
+012690 012F8F
 ; Cypro-Minoan
 ; Egyptian Hieroglyphs
 ; Egyptian Hieroglyph Format Controls
@@ -147,7 +149,9 @@
 ; Khitan Small Script
 ; Tangut Supplement
 ; Tangut Components Supplement
-018E00 01AFEF
+; Jurchen
+; Jurchen Radicals
+0191E0 01AFEF
 ; Kana Extended - B
 ; Kana Supplement
 ; Kana Extended - A
@@ -164,14 +168,17 @@
 ; Byzantine Musical Symbols
 ; Musical Symbols
 ; Ancient Greek Musical Notation
-01D250 01D2BF
+; Musical Symbols Supplement
+01D290 01D2BF
 ; Mayan Numerals
 ; Tai Xuan Jing Symbols
 ; Counting Rod Numerals
 01D380 01D3FF
 ; Mathematical Alphanumeric Symbols
 ; Sutton SignWriting
-01DAB0 01DEFF
+01DAB0 01DAFF
+; Miscellaneous Symbols and Arrows Extended
+01DC00 01DEFF
 ; Latin Extended-G
 ; Glagolitic Supplement
 ; Cyrillic Extended-D

@@ -30,7 +30,7 @@ COPYRIGHT = "Copyright © 1998-2026 Roman Czyborra, Paul Hardy, \
 Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, \
 Ælla Chiana Moskopp, Rebecca Bettencourt, Ho-Seok Ee, et al."
 
-VERSION = 17.0.05
+VERSION = 18.0.01
 
 all: otf
 

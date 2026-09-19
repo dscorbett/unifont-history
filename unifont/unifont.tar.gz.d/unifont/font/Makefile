@@ -21,7 +21,7 @@ FONTFORGE = fontforge
 PERL = 
 
 PACKAGE = "unifont"
-VERSION = 17.0.05
+VERSION = 18.0.01
 
 COPYRIGHT = "Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, \
 Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, \
@@ -199,7 +199,6 @@ ZH_UPPER_SUPERSET_HEX = $(COMPILED_DIR)/zh++.hex
 #
 ALL_HEX_PLANE00 =     plane00/unifont-base.hex \
 	              plane00/hangul-syllables.hex \
-	              plane00/izmg16-plane00.hex \
 	              plane00/plane00-nonprinting.hex \
 	              plane00/plane00-unassigned.hex \
 	              plane00/spaces.hex \
@@ -1385,7 +1384,7 @@ truetype-stamp: ttf-stamp ttf-csur-stamp ttf-upper-stamp
 #
 ttf: ttf-stamp
 
-ttf-stamp: hex-stamp
+ttf-stamp: hex-stamp bdf-stamp
 	# First, copy the ordinary version, to make a TrueType font.
 	# Remove the Variation Selectors, U+FE00..U+FE0F
 	grep -v "^FE0.:" $(COMPILED_DIR)/unifont-$(VERSION).hex \
@@ -1449,7 +1448,7 @@ ttf-stamp: hex-stamp
 #
 ttf-csur: ttf-csur-stamp
 
-ttf-csur-stamp: hex-stamp
+ttf-csur-stamp: hex-stamp bdf-stamp
 	install -p \
 		$(COMPILED_DIR)/unifont_csur-$(VERSION).hex \
 		$(TTFSRC)/unifont_csur.hex
@@ -1474,7 +1473,7 @@ ttf-csur-stamp: hex-stamp
 #
 ttf-upper: ttf-upper-stamp
 
-ttf-upper-stamp: hex-stamp
+ttf-upper-stamp: hex-stamp bdf-stamp
 	# First, copy the ordinary version, to make a TrueType font.
 	# Remove Variation Selectors, U+E0100..U+E01EF.
 	grep -v "^0E01[0-E].:" $(COMPILED_DIR)/unifont_upper-$(VERSION).hex \
