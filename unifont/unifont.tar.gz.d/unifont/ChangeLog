@@ -1,3 +1,56 @@
+2026-11-30  Paul Hardy <unifoundry@gmail.com>
+	* Version 18.0.01.
+	* font/plane00/izmg16-plane00.hex:
+	  - Removed u+3041..U+30FF to alt/izmg16-plane00-304x.hex because
+	    of a complaint of inconsistent styles among thoe glyphs.  As
+	    a result, Unifont-JP will use the glyphs in unifont-base.hex
+	    for that range.
+	* font/plane00/wqy.hex:
+	  - 晓晓Akatsuki:
+	    o Modified U+9B2E, adding more detail so it would be more
+	      recognizable.
+	    o Modified 㨗 (U+3A17), 䘠 (U+4620), 偼 (U+507C), 媫 (U+5AAB),
+	      虩 (U+8669) to reflect changes in Unicode 18.0.
+	  - 幻鹫_Blezig modified U+3B32, U+9094 (adjusting the 己
+	    component to be more consistent with the rest of
+	    Wen Quan Yi), and U+9FE6 (improving the “山”-like component
+	    on the right side).
+	* font/plane01/plane01.hex:
+	  - David Corbett contributed remaining Latin Extended-G glyphs,
+	    U+1DFCD..U+1DFFF.
+	  - 幻鹫_Blezig contributed Jurchen and Jurchen Radicals
+	    (U+18E00..U+19191 and U+191A0..U+191D2, respectively).
+	* font/plane02/zh-plane02.hex:
+	  - 晓晓Akatsuki:
+	    o Drew 201 missing glyphs among the first 6,300 entries of
+	      the Standard Glyph List of Generally Used Chinese Characters
+	      for Ancient Books Publishing (古籍印刷通用字规范字形表),
+	      replacing U+20818.
+	    o Modified 𠑗 (U+20457), 𠓲 (U+204F2) to reflect changes in
+	      Unicode 18.0.
+	    o Corrected 𠑣 (U+20463) and 𠄔 (U+20114).
+	    o Modified 𫔶 (U+2B536) to make left and right halves symmetrical.
+	    o Modified U+20208 (𠈈) and U+29C20–U+29C22 (𩰠, 𩰡, 𩰢).
+	  - 幻鹫_Blezig drew 3533 glyphs, replacing the previous versions
+	    of U+200E1, U+200F6, U+20130, U+204FA, U+2071A, U+207E1,
+	    U+2080E, U+26C29, U+27BC9, U+27BDF, U+27FEC, U+2805D, U+282CC,
+	    U+28678, U+28695, U+286F3, U+28712, U+28714, U+287AA, U+287E0,
+	    and U+28B49.  This includes all missing glyphs in the range
+	    U+27C00..U+289FF.
+	  - Kusanagi_Sans contributed the 542 glyphs in the CJK Compatibility
+	    Ideographs Supplement, in the range U+2F800..U+2FA1D.
+	* font/plane03/zh-plane03.hex:
+	  - 晓晓Akatsuki added Seal glyphs U+3D000..U+3FC3D,  covering
+	    the entirety of Volume 1 of the Shuowen Jiezi and the
+	    first half of Volume 2.
+	  - Further added Small Seal glyphs U+3D5A0, U+3D6DD, U+3D876,
+	    U+3D8B7, U+3D8C6, U+3DAA0, U+3DAB2, U+3E25A, U+3E6F7,
+	    U+3E6F8, U+3E794, U+3E979, U+3E9A5, U+3E9BA, U+3EE2F,
+	    U+3F093, U+3F27B, U+3F310, U+3F606, U+3F628, U+3FAD1,
+	    U+3FB79, and U+3FBBD.
+	  - 幻鹫_Blezig added U+3216F, which is a variant of U+285E4 (𨗤)
+	    and U+285CC (𨗌).
+
 2026-09-16  Paul Hardy <unifoundry@gmail.com>
 	* Version 18.0.01.
 	* Added new Plane 0 glyphs.

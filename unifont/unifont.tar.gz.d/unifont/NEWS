@@ -1,3 +1,12 @@
+2026-11-30: Release 18.0.02
+  * Released over 5000 new glyphs, mainly in Unicode Plane 2.
+  * Completed all remaining missing glyphs in the _Standard Glyph
+    List of Generally Used Chinese Characters for Ancient Books
+    Publishing_ (古籍印刷通用字规范字形表).
+  * CJK Compatibility Ideographs Supplement is now complete.
+  * Added the almost 1000 glyphs for Unicode 18.0 Jurchen and
+    Jurchen Radicals.
+
 2026-09-16: Release 18.0.01
   * Updated for Unicode 18.0.0, adding almost 400 new glyphs.
 

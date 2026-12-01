@@ -14,7 +14,7 @@ INSTALL = install
 GZFLAGS = -f -9 -n
 
 PACKAGE = "unifont"
-VERSION = 18.0.01
+VERSION = 18.0.02
 
 #
 # The settings below will install software, man pages, and documentation

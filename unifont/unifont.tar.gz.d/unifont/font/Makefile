@@ -21,7 +21,7 @@ FONTFORGE = fontforge
 PERL = 
 
 PACKAGE = "unifont"
-VERSION = 18.0.01
+VERSION = 18.0.02
 
 COPYRIGHT = "Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, \
 Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, \
